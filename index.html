@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>LOCAL STORAGE <br>JOHN TUTOR</h1>
+    <form onsubmit="output_data(event)">
+        <fieldset id="fieldSet">
+          <legend>input</legend>
+          <input type="text" id="name" placeholder="enter your name">
+          <input type="text" id="email" placeholder="enter your email">
+        </fieldset>
+          <button type="submit" >submit</button>
+    </form>
+     
+       <fieldset>
+          <legend>  output </legend>
+          <p>Name:<span id="outputName"></span></p><br><br>
+          <p>Email:<span id="outputEmail"></span></p>
+   
+        
+</fieldset>
+
+  </div>
+
+
+<script src="script.js"></script>
+
+
+
+</body>
+</html>

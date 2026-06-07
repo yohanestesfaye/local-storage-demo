@@ -1,0 +1,72 @@
+/*#fieldSet{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 2px solid #75bed1;
+    border-radius: 15px;
+} */
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #e2e2e2;
+    font-family: 'Parkinsans' ,"sans-serif";
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.container{
+    padding:10%;
+    border:1px #333 solid;
+    border-radius: 25px;
+    margin:10% 20%;
+    background-color: #f6f5f5;
+}
+
+.container h1{
+    text-align: center;
+    color: #333;
+    
+}
+.container fieldset{
+    border-radius: 25px;
+    padding: 5%;
+   
+    border:2px #63d5ef solid;
+
+}
+
+.container input{
+    width: 80%;
+    padding: 10px;
+    margin: 10px 10%;
+    border:1px #ccc solid;
+    border-radius: 15px;
+}
+button{
+    width: 80%;
+    padding: 10px;
+    margin: 5%;
+    border: 1px solid #ccc;
+    color: #fff;
+    cursor: pointer;
+    background-color: #333;
+    border-radius: 15px;
+  
+}
+
+button:hover{
+    background-color: #63d5ef;
+    color: #333;
+    border: 1px solid #333;
+}
+
+.container p span{
+    color:rgb(163,109,38);
+    font-weight: 600;
+}
+
