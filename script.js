@@ -56,4 +56,5 @@ localStorage.setItem("email", inputEmail);
 
 var keys=localStorage.key(1); // returns the name of the first key in localStorage
 console.log("First key in localStorage:", keys);
-
+ 
+JSON.parse(localStorage.getItem(name));
